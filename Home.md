@@ -1,1 +1,1 @@
-Welcome to the blog wiki!
+This is largely where I'll stage some blog entries... we'll see
